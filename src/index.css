@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-accent: #2563eb;
+}
+
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 5rem; }
